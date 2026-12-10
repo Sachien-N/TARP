@@ -1,0 +1,41 @@
+project:
+  title: "Cross-Lingual RAG with Minority-Language Evidence Coverage"
+  seed: 3901
+  output_dir: "results"
+  data_dir: "data/raw"
+  chunk_words: 120
+  chunk_overlap_words: 20
+
+retrieval:
+  encoder: "intfloat/multilingual-e5-small"
+  encoder_revision: "0a1c1d9ee03224db176563ffcfbc3bbc38f35266"
+  alternate_encoder: "BAAI/bge-m3"
+  alternate_encoder_revision: "be9f7f99731dba86ab44550821489908ef3b4baa"
+  top_n: 30
+  k: 5
+  m_grid: [1, 2, 3]
+  floor_grid: [0.50, 0.60, 0.70, 0.80]
+  default_m: 1
+  default_floor: 0.60
+  generator_context_budget_tokens: 1800
+  max_new_tokens: 256
+  embedding_batch_size: 16
+  run_encoder_ablation: true
+
+generation:
+  model: "Qwen/Qwen3-1.7B"
+  revision: "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e"
+  do_sample: false
+  enable_thinking: false
+
+evaluation:
+  primary_holdout_source_id: ""
+  secondary_holdout_query_language: "ta"
+  minimum_language_questions_for_claim: 20
+  bootstrap_replicates: 2000
+  permutation_replicates: 10000
+  alpha: 0.05
+  human_judgment_sample_path: "data/raw/human_judgments.jsonl"
+  paraphrase_field_en: "paraphrase_en"
+  paraphrase_field_ta: "paraphrase_ta"
+

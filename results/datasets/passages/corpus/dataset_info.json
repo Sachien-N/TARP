@@ -1,0 +1,60 @@
+{
+  "citation": "",
+  "description": "",
+  "features": {
+    "passage_id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "source_id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "language": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "chunk_index": {
+      "dtype": "int32",
+      "_type": "Value"
+    },
+    "title": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "text": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "source_url": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "license": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "access_date": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "verification_status": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "reviewer": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "review_date": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "review_decision": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": ""
+}

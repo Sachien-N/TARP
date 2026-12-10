@@ -1,0 +1,59 @@
+{
+  "citation": "",
+  "description": "",
+  "features": {
+    "question_id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "source_id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "question_en": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "question_ta": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "gold_answer_en": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "gold_answer_ta": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "split": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "evidence_stratum": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "tamil_pair_verified": {
+      "dtype": "bool",
+      "_type": "Value"
+    },
+    "query_languages": {
+      "feature": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "_type": "Sequence"
+    },
+    "paraphrase_en": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "paraphrase_ta": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": ""
+}

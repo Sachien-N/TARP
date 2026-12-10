@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cross-lingual-rag-coverage"
+version = "0.1.0"
+description = "Reproducible English-Tamil evidence coverage evaluation for RAG reranking"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "accelerate==1.15.0",
+  "datasets==3.6.0",
+  "faiss-cpu==1.12.0",
+  "matplotlib==3.10.3",
+  "numpy==2.3.1",
+  "pandas==2.3.1",
+  "pypdf==6.21.2",
+  "PyYAML==6.0.2",
+  "scikit-learn==1.7.1",
+  "scipy==1.16.1",
+  "sentencepiece==0.2.2",
+  "torch==2.14.1",
+  "transformers==4.57.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.1.1"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

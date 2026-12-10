@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+models/
+results/index.faiss
+results/bge_m3_index.faiss
+results/passage_embeddings.npy
+results/bge_m3_passage_embeddings.npy
