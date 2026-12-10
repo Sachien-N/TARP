@@ -2,6 +2,10 @@
 
 Research prototype for CSI3901 Technical Answers for Real World Problems (TARP). It tests whether a relevance-gated Tamil/English coverage reranker improves evidence recall and answer quality at the same candidate set, passage limit, context-token budget, generator, prompt, decoding, and output order as relevance-only selection.
 
+## Google Colab
+
+[Open the self-contained Colab notebook](https://colab.research.google.com/github/Sachien-N/TARP/blob/main/notebooks/cross_lingual_rag_colab.ipynb). It includes the project modules, tests, pinned dependencies, configuration, and run guide. Run all cells top to bottom; leave Drive disabled for the empty starter run, or enable Drive and provide the approved files described in [`data/raw/README.md`](data/raw/README.md).
+
 ## Current research-data status
 
 The raw corpus starter files are empty. No public-service documents, translations, questions, labels, reviewer decisions, or human judgments were provided. The code and tests are implemented, but the current result package must report experiments as not run. The test fixtures are artificial unit examples and never enter the research dataset.

@@ -6,7 +6,6 @@ import time
 from dataclasses import dataclass
 from typing import Any
 
-import faiss
 import numpy as np
 
 
@@ -64,19 +63,22 @@ class TransformerEncoder:
 
 class DenseIndex:
     def __init__(self, passages: list[dict[str, Any]], embeddings: np.ndarray):
+        import faiss
+
         if len(passages) != len(embeddings):
             raise ValueError("passage/embedding row count mismatch")
         if len(passages) == 0:
             raise ValueError("cannot build FAISS index with no passages")
         self.passages = passages
+        self.faiss = faiss
         self.embeddings = np.asarray(embeddings, dtype="float32")
-        faiss.normalize_L2(self.embeddings)
-        self.index = faiss.IndexFlatIP(self.embeddings.shape[1])
+        self.faiss.normalize_L2(self.embeddings)
+        self.index = self.faiss.IndexFlatIP(self.embeddings.shape[1])
         self.index.add(self.embeddings)
 
     def search(self, query_embedding: np.ndarray, top_n: int) -> SearchResult:
         vector = np.asarray(query_embedding, dtype="float32").reshape(1, -1).copy()
-        faiss.normalize_L2(vector)
+        self.faiss.normalize_L2(vector)
         start = time.perf_counter()
         scores, indices = self.index.search(vector, min(top_n, len(self.passages)))
         latency = (time.perf_counter() - start) * 1000.0
@@ -88,5 +90,5 @@ class DenseIndex:
         return SearchResult(candidates, latency)
 
     def save(self, path: str) -> None:
-        faiss.write_index(self.index, path)
+        self.faiss.write_index(self.index, path)
 
