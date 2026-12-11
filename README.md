@@ -6,6 +6,8 @@ Research prototype for CSI3901 Technical Answers for Real World Problems (TARP).
 
 [Open the self-contained Colab notebook](https://colab.research.google.com/github/Sachien-N/TARP/blob/main/notebooks/cross_lingual_rag_colab.ipynb). It includes the project modules, tests, pinned dependencies, configuration, and run guide. Run all cells top to bottom; leave Drive disabled for the empty starter run, or enable Drive and provide the approved files described in [`data/raw/README.md`](data/raw/README.md).
 
+For detailed setup steps, expected outputs, and the path for running with reviewed data, see [`RUN_GUIDE.md`](RUN_GUIDE.md).
+
 ## Current research-data status
 
 The raw corpus starter files are empty. No public-service documents, translations, questions, labels, reviewer decisions, or human judgments were provided. The code and tests are implemented, but the current result package must report experiments as not run. The test fixtures are artificial unit examples and never enter the research dataset.

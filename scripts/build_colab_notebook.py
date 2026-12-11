@@ -40,7 +40,7 @@ This notebook contains the project code, tests, pinned dependencies, and configu
 
 The notebook never invents source documents, translations, labels, reviewer decisions, or results. First model downloads can require several gigabytes of free storage. The current default run does not download models because its corpus is empty.
 
-Repository guide: [README](https://github.com/Sachien-N/TARP/blob/main/README.md) · [source data requirements](https://github.com/Sachien-N/TARP/blob/main/data/raw/README.md) · [approved design and assumptions](https://github.com/Sachien-N/TARP/blob/main/DESIGN.md)
+Repository guide: [README](https://github.com/Sachien-N/TARP/blob/main/README.md) · [step-by-step run guide](https://github.com/Sachien-N/TARP/blob/main/RUN_GUIDE.md) · [source data requirements](https://github.com/Sachien-N/TARP/blob/main/data/raw/README.md) · [approved design and assumptions](https://github.com/Sachien-N/TARP/blob/main/DESIGN.md)
 """
     ),
     code(
